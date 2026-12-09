@@ -1,3 +1,6 @@
-Welcome to the BeTechified Backend Engineering Capstone Project Repo for Group 4
+## BeTechified Group 4 Capstone Project
 
-This is the main branch where final merges and changes would be made :)
+### Note-Taking API
+An API that allows users to create, retrieve, update, and delete text notes.
+
+> This is where the final merged codes would be.
